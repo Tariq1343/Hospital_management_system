@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f8ff;
+}
+
+.header {
+  background: #0269d9;
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  background: white;
+  margin-top: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 14px;
+  border-radius: 8px;
+  border: 1px solid #cdd6e6;
+  font-size: 16px;
+}
+
+button {
+  background: #0269d9;
+  color: white;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #005bb8;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.dashboard-cards {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.card {
+  width: 30%;
+  background: #e8f2ff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #c9e0ff;
+  transform: translateY(-3px);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background: #0269d9;
+  color: white;
+}
